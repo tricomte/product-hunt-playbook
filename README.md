@@ -15,13 +15,13 @@ Two launches in 2026: #1 of the day on May 28, then #1 of the day and of the wee
 * **#1 or don't launch.** The traffic goes to the top 3, mostly to #1. So all-in.
 * **It's decided around 4am PT.** For the first 4 hours the votes are hidden and the homepage is shuffled. Then the real ranking shows, and the US wakes up to it.
 * **Launch at 00:01 PT, i.e. 9am in Paris.** Those 4 hours are Europe's morning, so start with the people you know there. In October we were #2 at 5am and only got back to #1 around 10am.
-* **Don't ask for upvotes.** [Product Hunt's policy](https://www.producthunt.com/launch/sharing-your-launch) forbids it, and a launch that breaks the rules [can lose its place, or its maker the account](https://www.producthunt.com/launch/before-launch). Ask people to come and see, try it, and tell you what they think.
-* **Know the size of the race.** We finished with 605 votes in May and 576 in October. On a crowded day, #1 can take 1,200.
+* **Don't ask for upvotes.** It breaks [Product Hunt's rules](https://help.producthunt.com/en/articles/17734384-5-how-to-promote-your-launch-and-what-to-avoid) and can get your launch removed. Ask people to come and see, try it, and tell you what they think.
+* **Know the size of the race.** Both of our #1s took about 600 votes. On a crowded day, #1 can take 1,200.
 
 ## 3 to 4 weeks before
 
 - [ ] Finish the page first. Good hunters look at it before they commit
-- [ ] Ask a hunter whose followers would care, because they get notified. Chris Messina hunted both of our launches
+- [ ] Decide who posts it. Chris Messina hunted both of our launches, but [you don't need a hunter](https://help.producthunt.com/en/articles/17734646-8-launch-faq-and-myths): [the email goes to the makers' followers](https://help.producthunt.com/en/articles/2690626-how-do-i-share-my-post), not the hunter's
 - [ ] Write to the people who already know you: users, past commenters, friends. Tell them the date and give them early access. Founders who just launched themselves answer the most
 - [ ] Keep one sheet: who, on which app they really answer, and who on the team writes to them
 - [ ] Prepare the email to your users, a banner for each teammate, a "live on Product Hunt" GIF, a kit for friends who want to post, and everyone's own post
@@ -29,7 +29,7 @@ Two launches in 2026: #1 of the day on May 28, then #1 of the day and of the wee
 ## The page
 
 - [ ] A product demo video first, about 1 minute: what it is, then 4 or 5 things it does, with real examples. Not a Loom
-- [ ] 4 or 5 images at [1270x760](https://help.producthunt.com/en/articles/5473122-how-to-post-media), one title and one picture each
+- [ ] 4 or 5 images at [1270x760](https://help.producthunt.com/en/articles/17834537-4-build-your-product-page), one title and one picture each
 - [ ] Read the top 10 of the last few weeks, and use the same structure
 - [ ] The maker comment and the hunter comment, written ahead
 - [ ] The whole team as makers, and only the tools you really use under "Built with"
